@@ -1,0 +1,28 @@
+# Symfony
+/var/
+/vendor/
+/public/bundles/
+/.web-server-id
+
+# Environment
+.env.local
+.env.local.php
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Cache
+.php-cs-fixer.cache
